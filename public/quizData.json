@@ -1,0 +1,122 @@
+[
+  {
+    "id": 0,
+    "question": "In coding, what is a 'Variable'?",
+    "options": {
+      "a": "A type of computer virus",
+      "b": "A container used to store information (like a name or a number)",
+      "c": "The screen where you see the code",
+      "d": "A button on the keyboard"
+    },
+    "answer": "A container used to store information (like a name or a number)",
+    "correct_option": "b"
+  },
+  {
+    "id": 1,
+    "question": "Which of these is the most common way to display text on a screen in many languages?",
+    "options": {
+      "a": "write.this()",
+      "b": "show()",
+      "c": "print()",
+      "d": "display()"
+    },
+    "answer": "print()",
+    "correct_option": "c"
+  },
+  {
+    "id": 2,
+    "question": "What is an 'infinite loop'?",
+    "options": {
+      "a": "A code that runs very fast.",
+      "b": "A code that fixes itself.",
+      "c": "A piece of code that keeps repeating forever and never stops.",
+      "d": "A code that deletes your files."
+    },
+    "answer": "A piece of code that keeps repeating forever and never stops.",
+    "correct_option": "c"
+  },
+  {
+    "id": 3,
+    "question": "If you want a program to do something ONLY if a certain condition is true, which statement do you use?",
+    "options": {
+      "a": "Repeat",
+      "b": "If",
+      "c": "Stop",
+      "d": "Go"
+    },
+    "answer": "If",
+    "correct_option": "b"
+  },
+  {
+    "id": 4,
+    "question": "What is a 'Bug' in a program?",
+    "options": {
+      "a": "A feature that users love.",
+      "b": "An error or mistake in code that makes it work incorrectly.",
+      "c": "A small piece of hardware.",
+      "d": "A fast way to type."
+    },
+    "answer": "An error or mistake in code that makes it work incorrectly.",
+    "correct_option": "b"
+  },
+  {
+    "id": 5,
+    "question": "Which programming language is primarily known for its use in developing Android applications historically?",
+    "options": {
+      "a": "Swift",
+      "b": "PHP",
+      "c": "Java",
+      "d": "C#"
+    },
+    "answer": "Java",
+    "correct_option": "c"
+  },
+  {
+    "id": 6,
+    "question": "What is 'Debugging'",
+    "options": {
+      "a": "Writing new codej",
+      "b": "Deleting the whole program",
+      "c": "Finding and fixing errors in the code",
+      "d": "Installing a new app"
+    },
+    "answer": "Finding and fixing errors in the code",
+    "correct_option": "c"
+  },
+  {
+    "id": 7,
+    "question": "What do you call the set of instructions that a computer follow?",
+    "options": {
+      "a": "A recipe",
+      "b": "A program",
+      "c": "A list ",
+      "d": "A menu"
+    },
+    "answer": "A program",
+    "correct_option": "b"
+  },
+  {
+    "id": 8,
+    "question": "In a database, what is a 'Primary Key'?",
+    "options": {
+      "a": "A key that opens the server room",
+      "b": "A shared field between two tables",
+      "c": "A unique identifier for a record in a table",
+      "d": "The most frequently accessed data"
+    },
+    "answer": "A unique identifier for a record in a table",
+    "correct_option": "c"
+  },
+  {
+    "id": 9,
+    "question": "Which later of the OSI model is responsible for IP addressing and routing?",
+    "options": {
+      "a": "Transport Layer",
+      "b": "Network Layer",
+      "c": "Data Link Layer",
+      "d": "Physical Layer"
+    },
+    "answer": "Network Layer",
+    "correct_option": "b"
+  }
+]
